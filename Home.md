@@ -1,1 +1,1 @@
-Welcome to the goInfo wiki!
+Welcome to the goInfo wiki!!!
